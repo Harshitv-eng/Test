@@ -1,0 +1,13 @@
+
+> system-design-prep@0.1.0 dev
+> next dev
+
+▲ Next.js 16.1.7 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+
+✓ Starting...
+✓ Ready in 1092ms
+○ Compiling / ...
+ GET / 200 in 4.8s (compile: 4.3s, render: 481ms)
+ GET /problem/url-shortener 200 in 2.4s (compile: 2.3s, render: 52ms)
